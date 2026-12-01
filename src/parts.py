@@ -130,7 +130,7 @@ def page(path, title, desc, body, noindex=False):
 </body></html>'''
 
 CONSENT = lambda topic, types: f'''<label class="consent"><input type="checkbox" name="sms_consent" value="yes">
-<span>Yes, text me about {topic}. I consent to receive conversational (external) text messages from Legacy Transportation LLC at the number provided. Consent is not a condition of service. We do not share or sell your private information, SMS opt-in or phone number.</span></label>
+<span>Yes, text me about {topic}. I agree to receive SMS messages from Legacy Transportation LLC at the number provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of service. We do not share or sell your private information, SMS opt-in or phone number.</span></label>
 <ul class="sms-terms">
 <li><b>Message types:</b> {types}</li>
 <li><b>Message frequency:</b> Messaging frequency may vary.</li>
