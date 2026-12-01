@@ -1,0 +1,60 @@
+# Legacy Transportation website. Installed on the server as /etc/caddy/sites/legacy.caddy and
+# loaded by an `import sites/*.caddy` line at the end of /etc/caddy/Caddyfile.
+# Caddy gets HTTPS certificates by itself once a domain's DNS points at this server (209.97.132.149).
+# The leads-page password hash is filled in on the server (see deploy/README section in ../README.md).
+
+www.ltransportation.com {
+	redir https://ltransportation.com{uri} permanent
+}
+
+ltransportation.com, legacy.209-97-132-149.sslip.io {
+	encode zstd gzip
+	root * /var/www/legacy
+
+	# Form submissions page (password protected)
+	handle /api/forms/leads {
+		basic_auth {
+			dispatch LEADS_PASSWORD_HASH
+		}
+		reverse_proxy 127.0.0.1:8790
+	}
+
+	# Quote and driver forms post here (server/forms.js)
+	handle /api/forms {
+		request_body {
+			max_size 32KB
+		}
+		reverse_proxy 127.0.0.1:8790
+	}
+
+	# Static site: /privacy serves privacy.html, etc.
+	handle {
+		try_files {path} {path}.html
+		file_server
+	}
+
+	handle_errors 404 {
+		rewrite * /404.html
+		file_server
+	}
+
+	# Pages: browsers always re-check (cheap 304 if unchanged). CSS/JS are linked as ?v=<hash>,
+	# so a versioned copy never changes and can be cached for a year.
+	@versioned {
+		path /style.css /main.js
+		query v=*
+	}
+	header @versioned Cache-Control "public, max-age=31536000, immutable"
+	@unversioned {
+		not query v=*
+		not path /api/*
+	}
+	header @unversioned Cache-Control "no-cache"
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options DENY
+		-Server
+	}
+}
