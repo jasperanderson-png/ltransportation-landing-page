@@ -129,13 +129,5 @@ def page(path, title, desc, body, noindex=False):
 {footer()}
 </body></html>'''
 
-CONSENT = lambda topic, types, msgs: f'''<label class="consent"><input type="checkbox" name="sms_consent" value="yes">
-<span>Yes, text me about {topic}. I agree to receive SMS messages from Legacy Transportation LLC at the number provided{msgs}. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of service. We do not share or sell your private information, SMS opt-in or phone number.</span></label>
-<ul class="sms-terms">
-<li><b>Message types:</b> {types}</li>
-<li><b>Message frequency:</b> Messaging frequency may vary.</li>
-<li><b>Message and data rates:</b> Message and data rates may apply.</li>
-<li><b>Opt out:</b> You can opt out any time by texting STOP.</li>
-<li><b>Help:</b> For assistance, text HELP or visit our website at <a href="https://ltransportation.com">ltransportation.com</a>. You can also call <a href="{TEL}">{PHONE}</a>.</li>
-<li><b>Privacy &amp; terms:</b> Visit <a href="/privacy">https://ltransportation.com/privacy</a> for privacy policy and <a href="/terms">https://ltransportation.com/terms</a> for Terms of Service.</li>
-</ul>'''
+CONSENT = lambda: '''<label class="consent"><input type="checkbox" name="sms_consent" value="yes">
+<span>By checking this box, I consent to receive conversational messages from Legacy Transportation LLC at the number provided, such as available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions. Reply STOP to opt-out; Reply HELP for support; Message &amp; data rates may apply; Messaging frequency may vary. Consent is optional and not a condition of service. No mobile opt-in or text message consent will be shared with third parties or affiliates; we do not share or sell your private information. Visit <a href="/privacy">https://ltransportation.com/privacy</a> for privacy policy and <a href="/terms">https://ltransportation.com/terms</a> for Terms of Service.</span></label>'''

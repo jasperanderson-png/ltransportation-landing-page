@@ -55,7 +55,7 @@ privacy = f'''<article class="legal">
 <p><b>Text messaging originator opt-in data and consent will not be shared with any third parties or affiliates.</b> SMS consent is not shared with third parties. All the above categories exclude text messaging originator opt-in data and consent.</p>
 
 <h2>Text messages (SMS)</h2>
-<p>If you check the SMS consent box on our forms, you agree to receive text messages from Legacy Transportation LLC at the number you provided about your quote, load updates, dispatch and, for drivers, recruiting. Message frequency varies. Message and data rates may apply. Reply <b>STOP</b> to opt out at any time and <b>HELP</b> for help. Consent is not a condition of any purchase or service. Full details are in our <a href="/terms">SMS Terms &amp; Conditions</a>.</p>
+<p>If you check the SMS consent box on our forms, you agree to receive text messages from Legacy Transportation LLC at the number you provided: conversational messages about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions. We do not send marketing or promotional text messages. Message frequency varies. Message and data rates may apply. Reply <b>STOP</b> to opt out at any time and <b>HELP</b> for help. Consent is not a condition of any purchase or service. Full details are in our <a href="/terms">SMS Terms &amp; Conditions</a>.</p>
 
 <h2>How long we keep information</h2>
 <p>We keep personal information only as long as needed for the purposes above, including to meet legal, tax, insurance and DOT record-keeping requirements.</p>
@@ -86,13 +86,15 @@ terms = f'''<article class="legal">
 <p>These terms apply to text messages (SMS) sent by Legacy Transportation LLC ("Legacy Transportation," "we," "us") from {PHONE}.</p>
 
 <h2>Program description</h2>
-<p>When you opt in on our website forms, by text or by phone, you may receive text messages from Legacy Transportation LLC, including:</p>
+<p>When you opt in on our website forms, by text or by phone, you may receive conversational text messages from Legacy Transportation LLC with brokers, shippers and our drivers, including:</p>
 <ul>
-<li>Freight quote follow-ups and rate confirmations</li>
-<li>Load and shipment updates: pickup, in-transit and delivery notifications</li>
-<li>Dispatch and appointment reminders</li>
-<li>Driver recruiting, application status and onboarding messages</li>
+<li>Available loads and load details</li>
+<li>Pickup and delivery coordination</li>
+<li>Shipment updates</li>
+<li>Appointment confirmations</li>
+<li>Dispatch instructions</li>
 </ul>
+<p>We do not send marketing or promotional text messages.</p>
 
 <div class="callout">
 <p style="margin:0 0 8px"><b>Messaging frequency may vary.</b></p>
