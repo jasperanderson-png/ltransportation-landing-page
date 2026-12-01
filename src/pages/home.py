@@ -165,7 +165,7 @@ html = head("Legacy Transportation LLC | Trucking Carrier in Hamlet, NC",
 {fld("Email","email","email",req=True,err="Please enter a valid email.",auto="email")}
 {fld("Phone","phone","tel",req=True,err="Please enter a valid phone number.",auto="tel",extra=PAT)}
 </div>
-{CONSENT("my quote and load updates", "conversational (external) messages about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions.", ", including conversational (external) messages about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions")}
+{CONSENT("my quote and load updates", "Conversations (external): text messages with brokers, shippers and our drivers about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions.", ", including Conversations (external) text messages with brokers, shippers and our drivers about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions")}
 </div>
 <p class="form-err" role="alert">Something went wrong sending your request. Please call dispatch at {PHONE}.</p>
 <div class="sf"><span class="note">GOES STRAIGHT TO DISPATCH</span>
@@ -224,7 +224,7 @@ html = head("Legacy Transportation LLC | Trucking Carrier in Hamlet, NC",
 {sel("CDL-A experience","d_exp",["Less than 1 year","1–2 years","3–5 years","5+ years"],req=True)}
 {fld("Home state","d_state",auto="address-level1")}
 </div>
-{CONSENT("my application, loads and dispatch", "conversational (external) messages about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions.", ", including conversational (external) messages about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions")}
+{CONSENT("my application, loads and dispatch", "Conversations (external): text messages with brokers, shippers and our drivers about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions.", ", including Conversations (external) text messages with brokers, shippers and our drivers about available loads, load details, pickup and delivery coordination, shipment updates, appointment confirmations and dispatch instructions")}
 <p class="form-err" role="alert">Something went wrong. Please call recruiting at {PHONE}.</p>
 <div class="sf"><span class="note">WE CALL YOU BACK</span><div class="btns"><button class="btn btn-green" type="submit" data-send>Apply to Drive <span class="arrow" aria-hidden="true">→</span></button></div></div>
 </form>
