@@ -135,7 +135,7 @@ CONSENT = lambda topic, types, msgs: f'''<label class="consent"><input type="che
 <li><b>Message types:</b> {types}</li>
 <li><b>Message frequency:</b> Messaging frequency may vary.</li>
 <li><b>Message and data rates:</b> Message and data rates may apply.</li>
-<li><b>Opt out:</b> Reply STOP to opt out at any time.</li>
-<li><b>Help:</b> Reply HELP for help, or call <a href="{TEL}">{PHONE}</a>.</li>
+<li><b>Opt out:</b> You can opt out any time by texting STOP.</li>
+<li><b>Help:</b> For assistance, text HELP or visit our website at <a href="https://ltransportation.com">ltransportation.com</a>. You can also call <a href="{TEL}">{PHONE}</a>.</li>
 <li><b>Privacy &amp; terms:</b> Visit <a href="/privacy">https://ltransportation.com/privacy</a> for privacy policy and <a href="/terms">https://ltransportation.com/terms</a> for Terms of Service.</li>
 </ul>'''
